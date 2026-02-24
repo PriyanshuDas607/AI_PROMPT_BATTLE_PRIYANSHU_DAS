@@ -125,4 +125,4 @@ Create a visually appealing, professional landing page for QuickBites that feels
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-project github - https://github.com/PriyanshuDas607/AI_PROMPT_BATTLE_PRIYANSHU_DAS
+project live link - https://github.com/PriyanshuDas607/AI_PROMPT_BATTLE_PRIYANSHU_DAS](https://priyanshudas607.github.io/AI_PROMPT_BATTLE_PRIYANSHU_DAS/
